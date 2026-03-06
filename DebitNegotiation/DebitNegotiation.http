@@ -1,0 +1,6 @@
+@DebitNegotiation_HostAddress = http://localhost:5178
+
+GET {{DebitNegotiation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

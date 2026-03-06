@@ -1,0 +1,76 @@
+# Build results
+bin/
+obj/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# Visual Studio cache/options
+.vs/
+
+# Rider cache/options
+.idea/
+*.sln.iml
+*.sln.DotSettings.user
+.rider/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.user
+*.userprefs
+
+# Build folder
+[Bb]uild[Ll]og*/
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+*.nuget.props
+*.nuget.targets
+
+# Local packages
+packages/
+.packages/
+
+# NuGet v3+ lockfile
+project.lock.json
+project.assets.json
+
+# Entity Framework
+*.db
+*.db-shm
+*.db-wal
+
+# Application settings (keep template, ignore local overrides)
+appsettings.Development.json
+appsettings.Production.json
+appsettings.Local.*
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Built output
+dist/
+build/
